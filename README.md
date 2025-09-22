@@ -1,6 +1,6 @@
 # ATM-cash-denomination
 def atm_cash(amount):
-    # Available denominations (you can modify this list as per requirement)
+    # Available denominations
     denominations = [2000, 500, 200, 100]
     
     # Dictionary to store the result
